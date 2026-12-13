@@ -24,9 +24,9 @@ const DICT = {
     'cta.work': 'Ver mi trabajo',
 
     'hero.hello': 'Hola, soy Jorge',
-    'hero.status': 'Abierto a oportunidades laborales',
+    'hero.status': 'Disponible para proyectos de tu negocio',
     'hero.role': 'Desarrollador backend Java · Cofundador de Skyonetec',
-    'hero.lead': 'Construyo software de gestión, rastreo GPS y automatización con IA que empresas reales usan todos los días. Lidero el desarrollo en Skyonetec y busco sumarme a un equipo como desarrollador backend Java.',
+    'hero.lead': 'Construyo software de gestión, rastreo GPS y automatización con IA que empresas reales usan todos los días. Lidero el desarrollo en Skyonetec y adapto estos sistemas a tu negocio.',
 
     'sys.title': 'arquitectura.típica',
     'sys.clientK': 'clientes',
@@ -114,7 +114,7 @@ const DICT = {
     'about.f3k': 'Aprendiendo',
 
     'contact.title': '¿Hablamos?',
-    'contact.lead': 'Estoy abierto a ofertas de empleo como desarrollador backend Java, en Barranquilla o remoto. También respondo propuestas de proyectos.',
+    'contact.lead': '¿Tienes un negocio? Cuéntame qué necesitas y adapto el sistema a tu operación. También escucho ofertas como desarrollador backend Java, en Barranquilla o remoto.',
     'contact.copied': 'Correo copiado',
     'form.name': 'Nombre',
     'form.email': 'Correo',
@@ -151,9 +151,9 @@ const DICT = {
     'cta.work': 'See my work',
 
     'hero.hello': 'Hi, I\'m Jorge',
-    'hero.status': 'Open to job opportunities',
+    'hero.status': 'Available for business projects',
     'hero.role': 'Java backend developer · Co-founder of Skyonetec',
-    'hero.lead': 'I build management software, GPS tracking and AI automation that real companies use every day. I lead development at Skyonetec and I\'m looking to join a team as a Java backend developer.',
+    'hero.lead': 'I build management software, GPS tracking and AI automation that real companies use every day. I lead development at Skyonetec and adapt these systems to your business.',
 
     'sys.title': 'typical.architecture',
     'sys.clientK': 'clients',
@@ -241,7 +241,7 @@ const DICT = {
     'about.f3k': 'Learning',
 
     'contact.title': 'Let\'s talk',
-    'contact.lead': 'I\'m open to job offers as a Java backend developer, in Barranquilla or remote. I also reply to project proposals.',
+    'contact.lead': 'Do you run a business? Tell me what you need and I\'ll adapt the system to your operation. I also consider Java backend roles, in Barranquilla or remote.',
     'contact.copied': 'Email copied',
     'form.name': 'Name',
     'form.email': 'Email',
